@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
