@@ -13,6 +13,6 @@ SessionLocal = sessionmaker(engine, expire_on_commit=False)
 class Base(DeclarativeBase):
     """Base model for all models"""
 
-def get_db() -> Iterator[Session]:
+def get_session() -> Iterator[Session]:
     with SessionLocal() as session:
         yield session
